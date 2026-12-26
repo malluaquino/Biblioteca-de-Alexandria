@@ -38,6 +38,12 @@ O código está organizado em três partes principais:
 
 O projeto utiliza SQL Server. O script de criação do banco e das tabelas está disponível na pasta `BANCO DE DADOS`.
 
+## Demonstração
+
+Vídeo demonstrativo do funcionamento do projeto:
+https://youtu.be/bHfBbyB4qn0
+
+
 ## Autoria
 
 Projeto individual desenvolvido para fins acadêmicos no curso de Sistemas de Informação.
